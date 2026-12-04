@@ -1,0 +1,51 @@
+[
+  {
+    "id": "deploy-001",
+    "component": "embedding-service",
+    "version": "1.0.0",
+    "model": "all-minilm-l6-v2",
+    "embedding_dim": 384,
+    "deployed_at": "2024-05-10T09:00:00Z",
+    "deployed_by": "bob.martinez",
+    "status": "superseded",
+    "notes": "Initial embedding model. 384-dimensional vectors. Superseded by deploy-003."
+  },
+  {
+    "id": "deploy-002",
+    "component": "api",
+    "version": "0.3.1",
+    "deployed_at": "2024-07-15T14:00:00Z",
+    "deployed_by": "alice.chen",
+    "status": "superseded",
+    "notes": "Added brain isolation to all query paths. Fixed cross-brain data leak in /retrieve endpoint."
+  },
+  {
+    "id": "deploy-003",
+    "component": "embedding-service",
+    "version": "2.0.0",
+    "model": "nomic-embed-text",
+    "embedding_dim": 768,
+    "deployed_at": "2024-09-14T09:00:00Z",
+    "deployed_by": "bob.martinez",
+    "status": "deployed",
+    "notes": "Upgraded embedding model to nomic-embed-text (768 dims). Required full re-embedding of all brains. See INC-001."
+  },
+  {
+    "id": "deploy-004",
+    "component": "api",
+    "version": "0.5.0",
+    "deployed_at": "2024-11-20T16:30:00Z",
+    "deployed_by": "carol.okonkwo",
+    "status": "deployed",
+    "notes": "Added FTS5 keyword search and RRF fusion. Added knowledge status field. Added soft-delete for brains."
+  },
+  {
+    "id": "deploy-005",
+    "component": "api",
+    "version": "0.5.1",
+    "deployed_at": "2024-11-28T11:00:00Z",
+    "deployed_by": "alice.chen",
+    "status": "deployed",
+    "notes": "Hotfix: regex in brain cleanup script caused accidental deletion of engineering-team brain. See INC-002."
+  }
+]
