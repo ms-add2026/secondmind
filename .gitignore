@@ -221,3 +221,42 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+cat >> .gitignore <<'EOF'
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Frontend
+node_modules/
+dist/
+.next/
+coverage/
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+data/runtime/
+models/
+logs/
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+EOF
